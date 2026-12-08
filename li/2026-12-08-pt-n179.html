@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Compartilhar no LinkedIn · FARO TID</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Libre+Franklin:wght@400&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#FAF8F6;color:#2D2D2D;font:16px/1.55 'Libre Franklin',sans-serif}
+.w{max-width:560px;margin:0 auto;padding:28px 16px 40px}.m{font:600 13px Jost;letter-spacing:2px;color:#592001}
+h1{font:600 24px/1.25 Jost;color:#592001;margin:10px 0 4px}.s{color:#6B5446;margin:0 0 16px}
+pre{white-space:pre-wrap;font:15px/1.55 'Libre Franklin',sans-serif;background:#fff;border:1px solid #EADFD6;border-radius:10px;padding:16px;margin:0 0 18px;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+button{width:100%;background:#592001;color:#fff;border:0;border-radius:999px;padding:15px;font:600 16px Jost;cursor:pointer}
+.ok{display:none;text-align:center;color:#592001;font:500 15px Jost;margin:12px 0 0}.n{font-size:13px;color:#8A7A70;margin-top:14px;text-align:center}
+.f{height:5px;margin:0 0 20px;background:linear-gradient(90deg,#592001 0 33%,#FF7BAC 33% 66%,#E9C9A8 66%)}</style></head>
+<body><div class="f"></div><div class="w"><div class="m">FARO TID</div><h1>Compartilhar no LinkedIn</h1><p class="s">Copie o texto e cole na sua publicação.</p>
+<pre id="t">TRANSFORMAÇÃO, INOVAÇÃO E DESENVOLVIMENTO
+Marketing e marca
+
+Brasil: 73% dos consumidores já falaram com um agente de IA de uma empresa antes de comprar
+
+Pesquisa da Dynata com 1.000 consumidores e 150 executivos de experiência do cliente. Só 16% usam esses agentes para se informar sobre produtos, frente a 52% que usam assistentes como ChatGPT ou Copilot, e 84% preferem que um humano confirme compras importantes. 36% das empresas já usam agentes com clientes, mas só 13% relatam mais conversão.
+
+Fonte: TI Inside, 7 dez 2026
+https://tiinside.com.br/07/12/2026/agentes-de-ia-ja-influenciam-decisoes-de-compra-de-73-dos-consumidores-brasileiros/
+
+Powered by TID Academy</pre><button id="b">Copiar texto e abrir o LinkedIn</button><p class="ok" id="ok">Texto copiado! Abrindo o LinkedIn…</p><p class="n">No celular: toque em «Começar publicação» e mantenha pressionado para colar.</p></div>
+<script>const U="https://www.linkedin.com/feed/?shareActive=true&text=TRANSFORMA%C3%87%C3%83O%2C%20INOVA%C3%87%C3%83O%20E%20DESENVOLVIMENTO%0AMarketing%20e%20marca%0A%0ABrasil%3A%2073%25%20dos%20consumidores%20j%C3%A1%20falaram%20com%20um%20agente%20de%20IA%20de%20uma%20empresa%20antes%20de%20comprar%0A%0APesquisa%20da%20Dynata%20com%201.000%20consumidores%20e%20150%20executivos%20de%20experi%C3%AAncia%20do%20cliente.%20S%C3%B3%2016%25%20usam%20esses%20agentes%20para%20se%20informar%20sobre%20produtos%2C%20frente%20a%2052%25%20que%20usam%20assistentes%20como%20ChatGPT%20ou%20Copilot%2C%20e%2084%25%20preferem%20que%20um%20humano%20confirme%20compras%20importantes.%2036%25%20das%20empresas%20j%C3%A1%20usam%20agentes%20com%20clientes%2C%20mas%20s%C3%B3%2013%25%20relatam%20mais%20convers%C3%A3o.%0A%0AFonte%3A%20TI%20Inside%2C%207%20dez%202026%0Ahttps%3A%2F%2Ftiinside.com.br%2F07%2F12%2F2026%2Fagentes-de-ia-ja-influenciam-decisoes-de-compra-de-73-dos-consumidores-brasileiros%2F%0A%0APowered%20by%20TID%20Academy",X=document.getElementById('t').innerText;
+async function cp(){try{await navigator.clipboard.writeText(X);return 1}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('t'));const s=getSelection();s.removeAllRanges();s.addRange(r);try{return document.execCommand('copy')}catch(_){return 0}}}
+document.getElementById('b').onclick=async()=>{await cp();document.getElementById('ok').style.display='block';setTimeout(()=>location.href=U,900)};</script></body></html>

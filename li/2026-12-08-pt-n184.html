@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Compartilhar no LinkedIn · FARO TID</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Libre+Franklin:wght@400&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#FAF8F6;color:#2D2D2D;font:16px/1.55 'Libre Franklin',sans-serif}
+.w{max-width:560px;margin:0 auto;padding:28px 16px 40px}.m{font:600 13px Jost;letter-spacing:2px;color:#592001}
+h1{font:600 24px/1.25 Jost;color:#592001;margin:10px 0 4px}.s{color:#6B5446;margin:0 0 16px}
+pre{white-space:pre-wrap;font:15px/1.55 'Libre Franklin',sans-serif;background:#fff;border:1px solid #EADFD6;border-radius:10px;padding:16px;margin:0 0 18px;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
+button{width:100%;background:#592001;color:#fff;border:0;border-radius:999px;padding:15px;font:600 16px Jost;cursor:pointer}
+.ok{display:none;text-align:center;color:#592001;font:500 15px Jost;margin:12px 0 0}.n{font-size:13px;color:#8A7A70;margin-top:14px;text-align:center}
+.f{height:5px;margin:0 0 20px;background:linear-gradient(90deg,#592001 0 33%,#FF7BAC 33% 66%,#E9C9A8 66%)}</style></head>
+<body><div class="f"></div><div class="w"><div class="m">FARO TID</div><h1>Compartilhar no LinkedIn</h1><p class="s">Copie o texto e cole na sua publicação.</p>
+<pre id="t">TRANSFORMAÇÃO, INOVAÇÃO E DESENVOLVIMENTO
+Direção e estratégia
+
+Luciana Santos: «Não seremos apenas consumidores de tecnologias desenvolvidas fora da nossa realidade»
+
+Soberania digital. «Significa ter autonomia para inovar, produzir e garantir» que o progresso tecnológico beneficie a região.
+
+De usar a apropriar. A conferência, presidida pelo Brasil, busca passar de usar a IA a se apropriar do valor que ela gera.
+
+Fonte: CEPAL (comunicado), 1 dez 2026
+https://www.cepal.org/en/pressreleases/using-artificial-intelligence-not-enough-latin-america-and-caribbean-must-appropriate
+
+Powered by TID Academy</pre><button id="b">Copiar texto e abrir o LinkedIn</button><p class="ok" id="ok">Texto copiado! Abrindo o LinkedIn…</p><p class="n">No celular: toque em «Começar publicação» e mantenha pressionado para colar.</p></div>
+<script>const U="https://www.linkedin.com/feed/?shareActive=true&text=TRANSFORMA%C3%87%C3%83O%2C%20INOVA%C3%87%C3%83O%20E%20DESENVOLVIMENTO%0ADire%C3%A7%C3%A3o%20e%20estrat%C3%A9gia%0A%0ALuciana%20Santos%3A%20%C2%ABN%C3%A3o%20seremos%20apenas%20consumidores%20de%20tecnologias%20desenvolvidas%20fora%20da%20nossa%20realidade%C2%BB%0A%0ASoberania%20digital.%20%C2%ABSignifica%20ter%20autonomia%20para%20inovar%2C%20produzir%20e%20garantir%C2%BB%20que%20o%20progresso%20tecnol%C3%B3gico%20beneficie%20a%20regi%C3%A3o.%0A%0ADe%20usar%20a%20apropriar.%20A%20confer%C3%AAncia%2C%20presidida%20pelo%20Brasil%2C%20busca%20passar%20de%20usar%20a%20IA%20a%20se%20apropriar%20do%20valor%20que%20ela%20gera.%0A%0AFonte%3A%20CEPAL%20(comunicado)%2C%201%20dez%202026%0Ahttps%3A%2F%2Fwww.cepal.org%2Fen%2Fpressreleases%2Fusing-artificial-intelligence-not-enough-latin-america-and-caribbean-must-appropriate%0A%0APowered%20by%20TID%20Academy",X=document.getElementById('t').innerText;
+async function cp(){try{await navigator.clipboard.writeText(X);return 1}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('t'));const s=getSelection();s.removeAllRanges();s.addRange(r);try{return document.execCommand('copy')}catch(_){return 0}}}
+document.getElementById('b').onclick=async()=>{await cp();document.getElementById('ok').style.display='block';setTimeout(()=>location.href=U,900)};</script></body></html>
