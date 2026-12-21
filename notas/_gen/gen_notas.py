@@ -160,7 +160,7 @@ def pagina(titulo, desc, url, og, cuerpo, fecha_txt):
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(titulo)}"><meta name="twitter:image" content="{esc(og)}">
 {FONTS}<style>{CSS}</style></head><body>
-<header class="top"><div class="wrap"><a class="marca" href="index.html">FARO <b>TID</b></a><img src="../_gen/perro.gif" alt="" width="104" height="45"></div></header>
+<header class="top"><div class="wrap"><a class="marca" href="index.html">FARO <b>TID</b></a><img src="../assets/perro.gif" alt="" width="104" height="45"></div></header>
 <main class="wrap">{cuerpo}
 <div class="sus sus-reenviar" hidden><strong>¿Le sirve a alguien de tu equipo?</strong><p>Reenviale esta nota: le llega con su propia tarjeta y, si le gusta, se suscribe gratis.</p><a class="btn" href="https://wa.me/?text={urllib.parse.quote(titulo + chr(10) + url, safe='')}" target="_blank" rel="noopener">Reenviar por WhatsApp</a><a class="btn2" href="mailto:?subject={urllib.parse.quote(titulo, safe='')}&amp;body={urllib.parse.quote(titulo + chr(10) + url, safe='')}">Reenviar por correo</a></div>
 <div class="sus sus-nuevo"><strong>FARO llega gratis cada mañana</strong><p>Lo esencial de la IA para quienes transforman organizaciones. A las 6:00, en tu correo.</p><a class="btn" href="{SUSCRIBIR}" target="_blank" rel="noopener">Suscribirme gratis</a></div>
@@ -183,7 +183,7 @@ def og_html(n, fecha_txt, perro):
 .f{{font-family:Poppins;font-weight:800;font-size:{150 if not larga else 116}px;line-height:.95;letter-spacing:-.03em;color:{PKD};white-space:nowrap}}
 .t{{font-family:Poppins;font-weight:700;font-size:48px;line-height:1.15;color:{BR};margin-top:22px;max-width:1000px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 .b{{position:absolute;left:64px;right:64px;bottom:40px;display:flex;justify-content:space-between;align-items:flex-end;font-family:'Space Mono';font-size:20px;color:{MUT};letter-spacing:.04em}}
-.b img{{height:74px}}
+.b img{{height:74px;mix-blend-mode:multiply}}
 </style></head><body><div class="c"><div class="top"><div class="m">FARO <b>TID</b></div>{tag(n['bloque'])}</div><div class="r"></div>
 <div class="f">{esc(n['cifra'])}</div><div class="t">{esc(n['corto'])}</div></div>
 <div class="b"><span>{fecha_txt.upper()} · TID ACADEMY</span><img src="{perro}"></div></body></html>'''
@@ -232,7 +232,7 @@ def main():
         desc = plain(n['paras'][0])[:180] if n['paras'] else n['cifra_pie']
         open(os.path.join(out, n['slug'] + '.html'), 'w').write(pagina(n['titulo'], desc, url, og, ''.join(cuerpo), fecha_txt))
         oh = os.path.join(out, 'og', n['slug'] + '.og.html')
-        open(oh, 'w').write(og_html(n, fecha_txt, os.path.join(HERE, 'perro.png')))
+        open(oh, 'w').write(og_html(n, fecha_txt, os.path.join(ROOT, "assets", "perro.gif")))
         og_jobs.append([oh, os.path.join(out, 'og', n['slug'] + '.png')])
     # índice del día
     items = ''.join(f'<a class="item" href="{n["slug"]}.html"><div class="n">{esc(n["cifra"])}</div><div style="flex:1">{tag(n["bloque"])}<div class="t">{esc(n["corto"])}</div></div><div class="f">›</div></a>' for n in notas)
