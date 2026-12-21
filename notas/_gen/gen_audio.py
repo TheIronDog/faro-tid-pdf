@@ -12,7 +12,7 @@ import json, sys, os, shutil, datetime, subprocess
 import gen_notas as G
 
 cfg = json.load(open(sys.argv[1]))
-base = cfg.get('base', 'https://theirondog.github.io/faro-tid-pdf/notas')
+base = cfg.get('base', 'https://faro.theirondog.ai/notas')
 y, m, d = map(int, cfg['fecha'].split('-'))
 fecha_txt = f'{G.DIAS[datetime.date(y, m, d).weekday()].capitalize()} {d} {G.MESES[m-1]} {y} · N.º {cfg["numero"]}'
 out = os.path.join(G.ROOT, cfg['fecha'])
