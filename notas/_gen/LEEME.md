@@ -11,3 +11,4 @@ El texto, la fuente y el gráfico salen de la edición archivada: no se reescrib
 Salida: notas/AAAA-MM-DD/{index.html, <slug>.html, og/<slug>.png, img/}.
 Dirección pública prevista: https://theirondog.github.io/faro-tid-pdf/notas/AAAA-MM-DD/<slug>.html (después, subdominio propio con DNS).
 En el mail, «Leer la nota» y cada ítem de «Las 5 de hoy» apuntarían a estas páginas.
+Suscriptor vs. visitante: los links del mail llevan ?de=mail; la página lo recuerda (localStorage), limpia la dirección y cambia «Suscribirme» por «Reenviá esta nota». Lo compartido va siempre sin marca.
