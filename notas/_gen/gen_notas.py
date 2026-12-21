@@ -120,7 +120,7 @@ h1{{font-family:Poppins,sans-serif;font-weight:700;font-size:27px;line-height:1.
 .btn2{{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:14px;background:#fff;border:1.5px solid {BR};color:{BR};font-family:Poppins,sans-serif;font-weight:600;font-size:14px;text-decoration:none;margin-top:12px}}
 footer{{margin:36px 0 0;padding:26px 0 34px;background:{BR};color:#E9C9A8;font-size:13px}}
 footer b{{font-family:Poppins,sans-serif;color:#fff}}footer b i{{font-style:normal;color:{PK}}}
-footer a{{color:#fff}}
+footer a{{color:#E9C9A8;text-decoration:none}}.contacto{{margin-top:12px;padding-top:10px;border-top:1px solid rgba(233,201,168,.25);font-size:12.5px;opacity:.85}}
 .item{{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid #E6DCD2;text-decoration:none;color:{INK}}}
 .item .n{{flex:0 0 118px;white-space:nowrap;font-family:Poppins,sans-serif;font-weight:800;font-size:19px;line-height:1.15;color:{PKD}}}
 .item .t{{font-family:Poppins,sans-serif;font-weight:600;font-size:16px;line-height:1.3;color:#2A1200;margin-top:6px}}
@@ -165,7 +165,7 @@ def pagina(titulo, desc, url, og, cuerpo, fecha_txt):
 <div class="sus sus-reenviar" hidden><strong>¿Le sirve a alguien de tu equipo?</strong><p>Reenviale esta nota: le llega con su propia tarjeta y, si le gusta, se suscribe gratis.</p><a class="btn" href="https://wa.me/?text={urllib.parse.quote(titulo + chr(10) + url, safe='')}" target="_blank" rel="noopener">Reenviar por WhatsApp</a><a class="btn2" href="mailto:?subject={urllib.parse.quote(titulo, safe='')}&amp;body={urllib.parse.quote(titulo + chr(10) + url, safe='')}">Reenviar por correo</a></div>
 <div class="sus sus-nuevo"><strong>FARO llega gratis cada mañana</strong><p>Lo esencial de la IA para quienes transforman organizaciones. A las 6:00, en tu correo.</p><a class="btn" href="{SUSCRIBIR}" target="_blank" rel="noopener">Suscribirme gratis</a></div>
 </main>
-<footer><div class="wrap"><b>FARO <i>TID</i></b><br>Update diario de IA · TID Academy · The Iron Dog<br>{fecha_txt}</div></footer>
+<footer><div class="wrap"><b>FARO <i>TID</i></b><br>Update diario de IA · TID Academy · The Iron Dog<br>{fecha_txt}<div class="contacto"><a href="mailto:hi@theirondog.ai?subject=Contacto%20desde%20FARO%20TID">hi@theirondog.ai</a> · <a href="https://theirondog.ai" target="_blank" rel="noopener">theirondog.ai</a></div></div></footer>
 <script>(function(){{try{{var q=new URLSearchParams(location.search);if(q.get('de')==='mail'){{localStorage.setItem('faro_sus','1');history.replaceState(null,'',location.pathname);}}if(localStorage.getItem('faro_sus')==='1'){{document.querySelector('.sus-nuevo').hidden=true;document.querySelector('.sus-reenviar').hidden=false;}}}}catch(e){{}}}})();</script>
 </body></html>'''
 
