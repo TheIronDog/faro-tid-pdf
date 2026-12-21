@@ -113,7 +113,7 @@ h1{{font-family:Poppins,sans-serif;font-weight:700;font-size:27px;line-height:1.
 .sig small{{display:block;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.05em;color:{MUT};margin-bottom:6px}}
 .sig strong{{display:block;font-family:Poppins,sans-serif;font-weight:700;font-size:17px;line-height:1.3;color:{BR}}}
 .sig em{{display:block;font-style:normal;font-family:Poppins,sans-serif;font-weight:600;font-size:14px;color:{PKD};margin-top:8px}}
-.sus{{margin:28px 0 0;padding:22px 20px;background:{ARE};border-radius:16px}}
+.sus[hidden]{{display:none}}.sus{{margin:28px 0 0;padding:22px 20px;background:{ARE};border-radius:16px}}
 .sus strong{{display:block;font-family:Poppins,sans-serif;font-weight:700;font-size:19px;color:{BR}}}
 .sus p{{margin:4px 0 14px;font-size:15px;color:{MUT}}}
 .btn{{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:{BR};color:#fff;font-family:Poppins,sans-serif;font-weight:600;font-size:15px;text-decoration:none}}
@@ -162,9 +162,11 @@ def pagina(titulo, desc, url, og, cuerpo, fecha_txt):
 {FONTS}<style>{CSS}</style></head><body>
 <header class="top"><div class="wrap"><a class="marca" href="index.html">FARO <b>TID</b></a><img src="../_gen/perro.png" alt="" width="76" height="40"></div></header>
 <main class="wrap">{cuerpo}
-<div class="sus"><strong>FARO llega gratis cada mañana</strong><p>Lo esencial de la IA para quienes transforman organizaciones. A las 6:00, en tu correo.</p><a class="btn" href="{SUSCRIBIR}" target="_blank" rel="noopener">Suscribirme gratis</a></div>
+<div class="sus sus-reenviar" hidden><strong>¿Le sirve a alguien de tu equipo?</strong><p>Reenviale esta nota: le llega con su propia tarjeta y, si le gusta, se suscribe gratis.</p><a class="btn" href="https://wa.me/?text={urllib.parse.quote(titulo + chr(10) + url, safe='')}" target="_blank" rel="noopener">Reenviar por WhatsApp</a><a class="btn2" href="mailto:?subject={urllib.parse.quote(titulo, safe='')}&amp;body={urllib.parse.quote(titulo + chr(10) + url, safe='')}">Reenviar por correo</a></div>
+<div class="sus sus-nuevo"><strong>FARO llega gratis cada mañana</strong><p>Lo esencial de la IA para quienes transforman organizaciones. A las 6:00, en tu correo.</p><a class="btn" href="{SUSCRIBIR}" target="_blank" rel="noopener">Suscribirme gratis</a></div>
 </main>
 <footer><div class="wrap"><b>FARO <i>TID</i></b><br>Update diario de IA · TID Academy · The Iron Dog<br>{fecha_txt}</div></footer>
+<script>(function(){{try{{var q=new URLSearchParams(location.search);if(q.get('de')==='mail'){{localStorage.setItem('faro_sus','1');history.replaceState(null,'',location.pathname);}}if(localStorage.getItem('faro_sus')==='1'){{document.querySelector('.sus-nuevo').hidden=true;document.querySelector('.sus-reenviar').hidden=false;}}}}catch(e){{}}}})();</script>
 </body></html>'''
 
 
