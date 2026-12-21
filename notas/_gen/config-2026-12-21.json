@@ -1,0 +1,10 @@
+{"fecha":"2026-12-21","numero":"021",
+ "edicion":"/mnt/project-files/faro-tid/ediciones/2026-12-21/faro-tid.html",
+ "edicion_web":"https://faro-tid.beehiiv.com/p/faro-tid-2026-12-21",
+ "notas":[
+  {"id":"n311","slug":"bank-of-america-defenderse-de-la-ia","bloque":"c","cifra":"1 de cada 3","cifra_pie":"dólares de IA se va en defenderse de ella","corto":"Bank of America: US$ 1 de cada 3 de IA va a defenderse"},
+  {"id":"n312","slug":"aseguradoras-agentes-de-ia","bloque":"c","cifra":"6 de 10","cifra_pie":"aseguradoras ya usan agentes de IA","corto":"Las aseguradoras ya usan agentes de IA"},
+  {"id":"n315","slug":"argentina-ia-sin-capacitacion","bloque":"h","cifra":"88 %","cifra_pie":"de los profesionales usa IA; solo 16 % se forma por su empresa","corto":"Argentina: casi todos usan IA, pocos se capacitan"},
+  {"id":"n316","slug":"chile-encuesta-cep-ia-empleo","bloque":"h","cifra":"7 de 10","cifra_pie":"chilenos creen que la IA destruirá más empleos de los que crea","corto":"Chile teme que la IA destruya empleo"},
+  {"id":"n318","slug":"julie-sweet-accenture-contratos-ia","bloque":"v","cifra":"US$ 50 M+","cifra_pie":"el tamaño de los contratos que, según su CEO, son sobre todo de IA y datos","corto":"Julie Sweet: los grandes contratos de Accenture son de IA y datos"}
+ ]}
