@@ -89,7 +89,7 @@ a{{color:{BR}}}
 .top .wrap{{display:flex;align-items:center;justify-content:space-between;height:60px}}
 .marca{{font-family:Poppins,sans-serif;font-weight:800;font-size:21px;letter-spacing:-.01em;color:{BR};text-decoration:none}}
 .marca b{{color:{PKD};font-weight:800}}
-.top img{{height:40px;width:auto}}
+.top img{{height:45px;width:auto}}
 .nav{{display:flex;justify-content:space-between;align-items:center;margin:18px 0 0;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.04em;color:{MUT}}}
 .nav a{{color:{BR};text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:14px;letter-spacing:0}}
 .regla{{height:2px;background:{BR};margin:16px 0 14px}}
@@ -160,7 +160,7 @@ def pagina(titulo, desc, url, og, cuerpo, fecha_txt):
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(titulo)}"><meta name="twitter:image" content="{esc(og)}">
 {FONTS}<style>{CSS}</style></head><body>
-<header class="top"><div class="wrap"><a class="marca" href="index.html">FARO <b>TID</b></a><img src="../_gen/perro.png" alt="" width="76" height="40"></div></header>
+<header class="top"><div class="wrap"><a class="marca" href="index.html">FARO <b>TID</b></a><img src="../_gen/perro.gif" alt="" width="104" height="45"></div></header>
 <main class="wrap">{cuerpo}
 <div class="sus sus-reenviar" hidden><strong>¿Le sirve a alguien de tu equipo?</strong><p>Reenviale esta nota: le llega con su propia tarjeta y, si le gusta, se suscribe gratis.</p><a class="btn" href="https://wa.me/?text={urllib.parse.quote(titulo + chr(10) + url, safe='')}" target="_blank" rel="noopener">Reenviar por WhatsApp</a><a class="btn2" href="mailto:?subject={urllib.parse.quote(titulo, safe='')}&amp;body={urllib.parse.quote(titulo + chr(10) + url, safe='')}">Reenviar por correo</a></div>
 <div class="sus sus-nuevo"><strong>FARO llega gratis cada mañana</strong><p>Lo esencial de la IA para quienes transforman organizaciones. A las 6:00, en tu correo.</p><a class="btn" href="{SUSCRIBIR}" target="_blank" rel="noopener">Suscribirme gratis</a></div>
