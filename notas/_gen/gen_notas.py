@@ -191,7 +191,7 @@ def og_html(n, fecha_txt, perro):
 
 def main():
     cfg = json.load(open(sys.argv[1]))
-    base = cfg.get('base', 'https://theirondog.github.io/faro-tid-pdf/notas')
+    base = cfg.get('base', 'https://faro.theirondog.ai/notas')
     if '--base' in sys.argv:
         base = sys.argv[sys.argv.index('--base') + 1]
     fecha = cfg['fecha']
