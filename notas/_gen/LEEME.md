@@ -12,3 +12,12 @@ Salida: notas/AAAA-MM-DD/{index.html, <slug>.html, og/<slug>.png, img/}.
 Dirección pública: https://faro.theirondog.ai/notas/AAAA-MM-DD/<slug>.html (subdominio propio, CNAME faro → theirondog.github.io en GoDaddy, 21 dic). Los links viejos de theirondog.github.io/faro-tid-pdf/ redirigen solos.
 En el mail, «Leer la nota» y cada ítem de «Las 5 de hoy» apuntarían a estas páginas.
 Suscriptor vs. visitante: los links del mail llevan ?de=mail; la página lo recuerda (localStorage), limpia la dirección y cambia «Suscribirme» por «Reenviá esta nota». Lo compartido va siempre sin marca.
+
+## Automático (desde el 23 dic 2026)
+La corrida de cada noche (hilo beehiiv, runbook paso 00q) ejecuta, después de escribir uat/AAAA-MM-DD/spec.json:
+
+    python3 notas/_gen/auto.py AAAA-MM-DD --push
+
+Arma el config solo (5 esenciales de spec-diseno.json, slug desde el título corto), genera páginas y tarjetas OG,
+copia el config a /mnt/project-files/faro-tid/diseno-pro/pagina-por-nota/ y pushea a la rama de Pages.
+Correrlo ANTES de gen_mail_dia.py, así los «Leer» del mail apuntan a estas páginas.
