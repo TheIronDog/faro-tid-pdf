@@ -1,0 +1,10 @@
+{"fecha":"2026-12-22","numero":"022",
+ "edicion":"/mnt/project-files/faro-tid/ediciones/2026-12-22/faro-tid.html",
+ "edicion_web":"https://faro-tid.beehiiv.com/p/faro-tid-2026-12-22",
+ "notas":[
+  {"id":"n319","slug":"warner-bros-discovery-agentes-facturas","bloque":"c","cifra":"95 %","cifra_pie":"de las correcciones que proponen los agentes, aprobadas por analistas","corto":"Facturas con errores, revisadas por agentes en Warner Bros. Discovery"},
+  {"id":"n320","slug":"carmax-atencion-telefonica-ia","bloque":"c","cifra":"900","cifra_pie":"personas en el centro de contacto, desde más de 3.000","corto":"Atención telefónica con IA: CarMax achica su centro de contacto"},
+  {"id":"n322","slug":"latam-autogestion-reservas-ia","bloque":"c","cifra":"90 %","cifra_pie":"de los cambios de reserva, sin hablar con una persona","corto":"Autogestión con IA: LATAM resuelve reservas sin personas"},
+  {"id":"n324","slug":"empleo-joven-ia","bloque":"h","cifra":"−19 %","cifra_pie":"empleo joven en ocupaciones expuestas a la IA, frente a lo esperado (EE.UU.)","corto":"La puerta de entrada al empleo se angosta para los jóvenes"},
+  {"id":"n326","slug":"satya-nadella-ciberseguridad","bloque":"v","cifra":"3","cifra_pie":"partes de su plan para darles ventaja a los defensores","corto":"Nadella: construir las defensas con el fuego encendido"}
+ ]}
