@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-23",
+ "numero": "023",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-23/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-23",
+ "notas": [
+  {
+   "id": "n327",
+   "slug": "itau-unibanco-abarata-ia-generativa-lanza",
+   "bloque": "c",
+   "cifra": "−65 %",
+   "cifra_pie": "costo de la IA generativa en Itaú Unibanco",
+   "corto": "Itaú Unibanco abarata su IA generativa y lanza más proyectos"
+  },
+  {
+   "id": "n328",
+   "slug": "agentes-ia-algar-telecom-mide-ahorro",
+   "bloque": "c",
+   "cifra": "142",
+   "cifra_pie": "agentes de IA en operación en Algar Telecom",
+   "corto": "Agentes de IA: Algar Telecom mide el ahorro de cada uno"
+  },
+  {
+   "id": "n329",
+   "slug": "sensores-ia-emory-reduce-caidas-hospital",
+   "bloque": "c",
+   "cifra": "−28 %",
+   "cifra_pie": "caídas de pacientes con sensores en Emory Healthcare",
+   "corto": "Sensores con IA: Emory reduce las caídas en el hospital"
+  },
+  {
+   "id": "n330",
+   "slug": "argentina-agentes-ia-llegan-antes-reglas",
+   "bloque": "h",
+   "cifra": "41 %",
+   "cifra_pie": "de los trabajadores argentinos ya usa agentes personales de IA",
+   "corto": "En Argentina, los agentes de IA llegan antes que las reglas"
+  },
+  {
+   "id": "n331",
+   "slug": "copilot-primer-empleo-menos-contrataciones-juniors",
+   "bloque": "h",
+   "cifra": "−29 %",
+   "cifra_pie": "contratación técnica en empresas que adoptaron Copilot",
+   "corto": "Copilot y el primer empleo: menos contrataciones de juniors"
+  }
+ ]
+}
