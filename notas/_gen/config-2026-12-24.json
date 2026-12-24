@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-24",
+ "numero": "024",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-24/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-24",
+ "notas": [
+  {
+   "id": "n338",
+   "slug": "nubank-abre-cuenta-chatgpt-otros-agentes",
+   "bloque": "c",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Nubank abre la cuenta a ChatGPT y otros agentes de IA"
+  },
+  {
+   "id": "n333",
+   "slug": "envios-ifood-millon-pedidos-ia-propia",
+   "bloque": "c",
+   "cifra": "1 M",
+   "cifra_pie": "de pedidos desde septiembre, con 190 modelos propios de IA",
+   "corto": "Envios iFood: un millón de pedidos con IA propia"
+  },
+  {
+   "id": "n335",
+   "slug": "planificacion-cargas-ia-mitad-equipo-cambia",
+   "bloque": "c",
+   "cifra": "50 %",
+   "cifra_pie": "menos personas planificando cargas; la mitad pasó a atención al cliente",
+   "corto": "Planificación de cargas con IA: la mitad del equipo cambia de tarea"
+  },
+  {
+   "id": "n334",
+   "slug": "tokio-marine-agente-decide-siniestros-van",
+   "bloque": "c",
+   "cifra": "R$ 570.000",
+   "cifra_pie": "de ahorro proyectado en 2027 con un agente propio",
+   "corto": "Tokio Marine: un agente decide qué siniestros van a peritaje"
+  },
+  {
+   "id": "n337",
+   "slug": "neel-nanda-advierte-chernobyl-ia",
+   "bloque": "v",
+   "cifra": "6 a 12",
+   "cifra_pie": "meses hasta que la cadena de razonamiento deje de ser una salvaguarda confiable, según Nanda",
+   "corto": "Neel Nanda advierte sobre un «Chernobyl de la IA»"
+  }
+ ]
+}
