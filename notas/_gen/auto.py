@@ -36,8 +36,8 @@ if not os.path.exists(cfgp):
         s = slug(SD['corto'][i]['es']) or i
         if s in usados: s += '-' + i
         usados.add(s)
-        notas.append(dict(id=i, slug=s, bloque=bl.get(i, 'c'), cifra=SD['cifras'][i]['es'].replace('%', ' %').replace('  %', ' %'),
-                          cifra_pie=SD['cifra_pie'][i]['es'], corto=SD['corto'][i]['es']))
+        notas.append(dict(id=i, slug=s, bloque=bl.get(i, 'c'), cifra=SD['cifras'].get(i, {}).get('es', '').replace('%', ' %').replace('  %', ' %'),
+                          cifra_pie=SD['cifra_pie'].get(i, {}).get('es', ''), corto=SD['corto'][i]['es']))
     json.dump(dict(fecha=F, numero=SD.get('numero', ''), edicion=ED + 'faro-tid.html',
                    edicion_web=f'https://faro-tid.beehiiv.com/p/faro-tid-{F}', notas=notas), open(cfgp, 'w'), ensure_ascii=False, indent=1)
 run('python3', 'gen_notas.py', f'config-{F}.json', cwd=G)
