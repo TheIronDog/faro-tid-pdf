@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-25",
+ "numero": "025",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-25/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-25",
+ "notas": [
+  {
+   "id": "n341",
+   "slug": "pyme-chilena-usa-ia-gente-vuelva",
+   "bloque": "c",
+   "cifra": "72 %",
+   "cifra_pie": "de salidas puntuales de camiones, desde 8%",
+   "corto": "Una pyme chilena usa IA para que su gente vuelva antes"
+  },
+  {
+   "id": "n342",
+   "slug": "t-mobile-encuentra-fallas-minutos-claude",
+   "bloque": "c",
+   "cifra": "2x",
+   "cifra_pie": "más rápido lanza funciones en su app T-Life",
+   "corto": "T-Mobile encuentra fallas en minutos con Claude"
+  },
+  {
+   "id": "n339",
+   "slug": "talento-ia-argentina-todavia-tiene",
+   "bloque": "h",
+   "cifra": "160.181",
+   "cifra_pie": "especialistas en IA que podría necesitar la Argentina en 2030; hoy hay 36.115",
+   "corto": "El talento en IA que la Argentina todavía no tiene"
+  },
+  {
+   "id": "n340",
+   "slug": "brasil-ia-rutina-oficina",
+   "bloque": "h",
+   "cifra": "48 %",
+   "cifra_pie": "de los trabajadores brasileños usa IA con frecuencia o siempre; en EE.UU., 26%",
+   "corto": "En Brasil, la IA ya es rutina en la oficina"
+  },
+  {
+   "id": "n343",
+   "slug": "jassy-ia-moda-estamos-comienzo",
+   "bloque": "v",
+   "cifra": "US$ 220.000 M",
+   "cifra_pie": "de inversión de Amazon en 2026, y más en 2027",
+   "corto": "Jassy: la IA no es una moda, estamos en el comienzo"
+  }
+ ]
+}
