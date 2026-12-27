@@ -89,7 +89,7 @@ a{{color:{BR}}}
 .top .wrap{{display:flex;align-items:center;justify-content:space-between;height:60px}}
 .marca{{font-family:Poppins,sans-serif;font-weight:800;font-size:21px;letter-spacing:-.01em;color:{BR};text-decoration:none}}
 .marca b{{color:{PKD};font-weight:800}}
-.top img{{height:45px;width:auto}}
+.top img{{height:52px;width:auto;display:block;margin-left:-9px}}  /* GB 27 dic: logo FARO */
 .nav{{display:flex;justify-content:space-between;align-items:center;margin:18px 0 0;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.04em;color:{MUT}}}
 .nav a{{color:{BR};text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:14px;letter-spacing:0}}
 .regla{{height:2px;background:{BR};margin:16px 0 14px}}
@@ -160,7 +160,7 @@ def pagina(titulo, desc, url, og, cuerpo, fecha_txt):
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(titulo)}"><meta name="twitter:image" content="{esc(og)}">
 {FONTS}<style>{CSS}</style></head><body>
-<header class="top"><div class="wrap"><a class="marca" href="index.html">FARO <b>TID</b></a><img src="../assets/perro.gif" alt="" width="104" height="45"></div></header>
+<header class="top"><div class="wrap"><a class="marca" href="index.html"><img src="../assets/faro-logo.svg" alt="FARO" height="52"></a></div></header>
 <main class="wrap">{cuerpo}
 <div class="sus sus-reenviar" hidden><strong>¿Le sirve a alguien de tu equipo?</strong><p>Reenviale esta nota: le llega con su propia tarjeta y, si le gusta, se suscribe gratis.</p><a class="btn" href="https://wa.me/?text={urllib.parse.quote(titulo + chr(10) + url, safe='')}" target="_blank" rel="noopener">Reenviar por WhatsApp</a><a class="btn2" href="mailto:?subject={urllib.parse.quote(titulo, safe='')}&amp;body={urllib.parse.quote(titulo + chr(10) + url, safe='')}">Reenviar por correo</a></div>
 <div class="sus sus-nuevo"><strong>FARO llega gratis cada mañana</strong><p>Lo esencial de la IA para quienes transforman organizaciones. A las 6:00, en tu correo.</p><a class="btn" href="{SUSCRIBIR}" target="_blank" rel="noopener">Suscribirme gratis</a></div>
@@ -176,7 +176,7 @@ def og_html(n, fecha_txt, perro):
 *{{box-sizing:border-box}}body{{margin:0;width:1200px;height:627px;background:{CRE};font-family:'Libre Franklin';overflow:hidden}}
 .c{{position:absolute;inset:0;padding:54px 64px}}
 .top{{display:flex;justify-content:space-between;align-items:center}}
-.m{{font-family:Poppins;font-weight:800;font-size:40px;color:{BR}}}.m b{{color:{PKD}}}
+.lg{{height:96px;width:auto;margin:-16px 0 -16px -16px}}
 .tag{{display:inline-block;font-family:Poppins;font-weight:600;font-size:22px;padding:5px 16px;border-radius:999px;background:#fff;border:2px solid #D9D2CC;color:#1F1A17}}
 .ai{{background:#1F1A17;color:#fff;padding:0 5px;border-radius:5px}}
 .r{{height:4px;background:{BR};margin:26px 0 30px}}
@@ -184,9 +184,9 @@ def og_html(n, fecha_txt, perro):
 .t{{font-family:Poppins;font-weight:700;font-size:48px;line-height:1.15;color:{BR};margin-top:22px;max-width:1000px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 .b{{position:absolute;left:64px;right:64px;bottom:40px;display:flex;justify-content:space-between;align-items:flex-end;font-family:'Space Mono';font-size:20px;color:{MUT};letter-spacing:.04em}}
 .b img{{height:74px;mix-blend-mode:multiply}}
-</style></head><body><div class="c"><div class="top"><div class="m">FARO <b>TID</b></div>{tag(n['bloque'])}</div><div class="r"></div>
+</style></head><body><div class="c"><div class="top"><img class="lg" src="{os.path.join(ROOT, 'assets', 'faro-logo.svg')}" alt="FARO">{tag(n['bloque'])}</div><div class="r"></div>
 <div class="f">{esc(n['cifra'])}</div><div class="t">{esc(n['corto'])}</div></div>
-<div class="b"><span>{fecha_txt.upper()} · TID ACADEMY</span><img src="{perro}"></div></body></html>'''
+<div class="b"><span>{fecha_txt.upper()} · TID ACADEMY</span></div></body></html>'''
 
 
 def main():

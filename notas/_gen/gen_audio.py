@@ -63,7 +63,7 @@ oh = os.path.join(out, 'og', slug + '.og.html')
 open(oh, 'w').write(f'''<!doctype html><html><head><meta charset="utf-8">{G.FONTS}<style>
 *{{box-sizing:border-box}}body{{margin:0;width:1200px;height:627px;background:{G.CRE};font-family:'Libre Franklin';overflow:hidden}}
 .c{{position:absolute;inset:0;padding:54px 64px}}.top{{display:flex;justify-content:space-between;align-items:center}}
-.m{{font-family:Poppins;font-weight:800;font-size:40px;color:{G.BR}}}.m b{{color:{G.PKD}}}
+.lg{{height:96px;width:auto;margin:-16px 0 -16px -16px}}
 .k{{font-family:'Space Mono';font-size:24px;letter-spacing:.06em;color:{G.PKD}}}
 .r{{height:4px;background:{G.BR};margin:26px 0 96px}}
 .row{{display:flex;align-items:center;gap:40px}}
@@ -72,10 +72,10 @@ open(oh, 'w').write(f'''<!doctype html><html><head><meta charset="utf-8">{G.FONT
 .d{{font-family:'Space Mono';font-size:26px;color:{G.MUT};margin-top:14px}}
 .b{{position:absolute;left:64px;right:64px;bottom:40px;display:flex;justify-content:space-between;align-items:flex-end;font-family:'Space Mono';font-size:20px;color:{G.MUT};letter-spacing:.04em}}
 .b img{{height:74px;mix-blend-mode:multiply}}
-</style></head><body><div class="c"><div class="top"><div class="m">FARO <b>TID</b></div><div class="k">FARO EN AUDIO</div></div><div class="r"></div>
+</style></head><body><div class="c"><div class="top"><img class="lg" src="{os.path.join(G.ROOT, 'assets', 'faro-logo.svg')}" alt="FARO"><div class="k">FARO EN AUDIO</div></div><div class="r"></div>
 <div class="row"><div class="p"><svg width="70" height="70" viewBox="0 0 16 16"><path d="M4 2.5v11l9.5-5.5z" fill="#fff"/></svg></div>
 <div><div class="t">{G.esc(cfg["titulo"])}</div><div class="d">{cfg["duracion"]} MIN · ESCUCHALO EN TU CELULAR</div></div></div></div>
-<div class="b"><span>{fecha_txt.upper()} · TID ACADEMY</span><img src="{perro}"></div></body></html>''')
+<div class="b"><span>{fecha_txt.upper()} · TID ACADEMY</span></div></body></html>''')
 jobs = os.path.join(out, 'og', 'jobs-audio.json')
 json.dump([[oh, os.path.join(out, 'og', slug + '.png')]], open(jobs, 'w'))
 subprocess.run(['node', os.path.join(G.HERE, 'og.js'), jobs], check=True)
