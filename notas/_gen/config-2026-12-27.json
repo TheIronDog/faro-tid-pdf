@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-27",
+ "numero": "027",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-27/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-27",
+ "notas": [
+  {
+   "id": "n344",
+   "slug": "salud-militar-ee-uu-escribe-ia",
+   "bloque": "c",
+   "cifra": "700.000",
+   "cifra_pie": "notas clínicas generadas con escucha ambiental",
+   "corto": "La salud militar de EE.UU. escribe con IA"
+  },
+  {
+   "id": "n345",
+   "slug": "redaccion-local-funciona-agentes",
+   "bloque": "c",
+   "cifra": "100",
+   "cifra_pie": "borradores por día; publica entre 20 y 30",
+   "corto": "Una redacción local que funciona con agentes"
+  },
+  {
+   "id": "n346",
+   "slug": "exportar-menos-gente-argentina",
+   "bloque": "h",
+   "cifra": "10,2 %",
+   "cifra_pie": "más de exportaciones, con 0,4% menos de empleo formal",
+   "corto": "Exportar más con menos gente en la Argentina"
+  },
+  {
+   "id": "n347",
+   "slug": "chile-teme-ia-quite-trabajo",
+   "bloque": "h",
+   "cifra": "80 %",
+   "cifra_pie": "de los chilenos cree que la IA reducirá empleos",
+   "corto": "Chile teme que la IA le quite trabajo"
+  },
+  {
+   "id": "n349",
+   "slug": "huang-ia-revolucion-industrial-completa",
+   "bloque": "v",
+   "cifra": "99 %",
+   "cifra_pie": "del trabajo de ciberseguridad debería hacerse con modelos abiertos, según Huang",
+   "corto": "Huang: la IA es una revolución industrial completa"
+  }
+ ]
+}
