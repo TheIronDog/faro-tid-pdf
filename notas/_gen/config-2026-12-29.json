@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-29",
+ "numero": "029",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-29/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-29",
+ "notas": [
+  {
+   "id": "n359",
+   "slug": "limites-innovar-caso-noma",
+   "bloque": "h",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "¿Hay límites para innovar? El caso Noma"
+  },
+  {
+   "id": "n360",
+   "slug": "ia-encarece-computadora-oficina",
+   "bloque": "c",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "La IA encarece la computadora de la oficina"
+  },
+  {
+   "id": "n361",
+   "slug": "sergey-levine-robots-mejoran-uso",
+   "bloque": "v",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Sergey Levine y los robots que mejoran con el uso"
+  }
+ ]
+}
