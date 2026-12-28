@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-28",
+ "numero": "028",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-28/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-28",
+ "notas": [
+  {
+   "id": "n350",
+   "slug": "asistente-naranja-x-absorbe-consultas",
+   "bloque": "c",
+   "cifra": "38 %",
+   "cifra_pie": "de las consultas las absorbe el asistente Nixi",
+   "corto": "El asistente de Naranja X absorbe consultas"
+  },
+  {
+   "id": "n351",
+   "slug": "hotel-cancun-tira-menos-comida-ia",
+   "bloque": "c",
+   "cifra": "US$ 165.000",
+   "cifra_pie": "de ahorro por año, según Winnow",
+   "corto": "Un hotel de Cancún tira menos comida con IA"
+  },
+  {
+   "id": "n352",
+   "slug": "oficina-argentina-mira-reojo-ia",
+   "bloque": "h",
+   "cifra": "46 %",
+   "cifra_pie": "cree que la IA ya hace tareas presenciales",
+   "corto": "La oficina argentina mira de reojo a la IA"
+  },
+  {
+   "id": "n354",
+   "slug": "rr-hh-europa-siente-listo-ia",
+   "bloque": "h",
+   "cifra": "43 %",
+   "cifra_pie": "de los líderes cree que RR.HH. está listo",
+   "corto": "RR.HH. en Europa no se siente listo para la IA"
+  },
+  {
+   "id": "n355",
+   "slug": "ceo-ebay-ia-marketing",
+   "bloque": "v",
+   "cifra": "90 %",
+   "cifra_pie": "de cambio en aperturas de mails con IA",
+   "corto": "El CEO de eBay y la IA en el marketing"
+  }
+ ]
+}
