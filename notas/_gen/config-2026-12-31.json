@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-31",
+ "numero": "031",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-31/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-31",
+ "notas": [
+  {
+   "id": "n366",
+   "slug": "paychex-deja-ia-liquide-sueldos-sola",
+   "bloque": "c",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Paychex deja que su IA liquide sueldos sola"
+  },
+  {
+   "id": "n367",
+   "slug": "incheon-suma-agente-ia-alertas-clima",
+   "bloque": "c",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Incheon suma un agente de IA ante alertas de clima"
+  },
+  {
+   "id": "n368",
+   "slug": "paulo-rebolledo-rappi-si-naciera-hoy",
+   "bloque": "v",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Paulo Rebolledo: Rappi, como si naciera hoy con IA"
+  }
+ ]
+}
