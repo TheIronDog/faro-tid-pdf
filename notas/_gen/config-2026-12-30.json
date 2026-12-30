@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-30",
+ "numero": "030",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2026-12-30/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2026-12-30",
+ "notas": [
+  {
+   "id": "n363",
+   "slug": "medicare-prueba-ia-autorizar-tratamientos",
+   "bloque": "c",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Medicare prueba la IA para autorizar tratamientos"
+  },
+  {
+   "id": "n365",
+   "slug": "itau-usa-ia-generativa-gasta-menos",
+   "bloque": "c",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Itaú usa más IA generativa y gasta menos"
+  },
+  {
+   "id": "n364",
+   "slug": "pat-grady-brecha-adopcion-ia",
+   "bloque": "v",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Pat Grady y la brecha de adopción de la IA"
+  }
+ ]
+}
