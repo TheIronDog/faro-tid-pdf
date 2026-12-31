@@ -1,0 +1,24 @@
+{
+ "fecha": "2027-01-01",
+ "numero": "032",
+ "edicion": "/mnt/project-files/faro-tid/ediciones/2027-01-01/faro-tid.html",
+ "edicion_web": "https://faro-tid.beehiiv.com/p/faro-tid-2027-01-01",
+ "notas": [
+  {
+   "id": "n369",
+   "slug": "jack-clark-va-sentir-2027",
+   "bloque": "v",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "Jack Clark y cómo se va a sentir 2027"
+  },
+  {
+   "id": "n371",
+   "slug": "laliga-delega-tareas-oficina-ia",
+   "bloque": "c",
+   "cifra": "",
+   "cifra_pie": "",
+   "corto": "LALIGA le delega tareas de oficina a la IA"
+  }
+ ]
+}
